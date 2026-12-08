@@ -71,9 +71,9 @@ Sunday: Closed
 STORE LOCATION AND CONTACT:
 
 123 Workwear Way
-Walker, Louisiana 70785
+New Orleans, Louisiana 70112
 
-Phone: (225) 555-0148
+Phone: (504) 555-0148
 Email: sales@dirtysouthworkwear.example
 
 This is a fictional demonstration store
